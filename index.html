@@ -46,7 +46,10 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- Only Inter is used by the app. The stylesheet loads without blocking the first paint
+         (the page shows in system fonts, then swaps to Inter), which was costing about 0.75 s on mobile. -->
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" /></noscript>
     <!-- Google tag (gtag.js). Measures ad sign-ups on the live site only; ad cookies stay off until
          the visitor accepts the cookie notice (Consent Mode). Conversions: src/googleAds.js. -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18537655280"></script>
