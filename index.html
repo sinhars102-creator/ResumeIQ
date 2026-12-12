@@ -7,14 +7,42 @@
     <meta name="theme-color" content="#3F7D6E" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="ResumeIQ" />
-    <meta property="og:title" content="ResumeIQ – Tailor your resume to any job, with edits you approve" />
+    <meta property="og:title" content="Tailor Your Resume to Any Job Description | ResumeIQ India" />
     <meta property="og:description" content="Suggested edits one at a time. You accept, edit or skip each one, and nothing is invented. Free to edit, PDF download from ₹79." />
     <meta property="og:url" content="https://www.myresumeiq.io/" />
     <meta property="og:image" content="https://www.myresumeiq.io/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ResumeIQ – Tailor your resume to any job, with edits you approve</title>
-    <meta name="description" content="Add your resume and a job description. ResumeIQ suggests edits one at a time; you accept, edit or skip each one. Nothing is added that your resume does not support. Free to edit, PDF download from ₹79." />
+    <title>Tailor Your Resume to Any Job Description | ResumeIQ India</title>
+    <meta name="description" content="Paste your resume and a job description. ResumeIQ suggests ATS-friendly edits you accept or skip, and never invents experience. Free to edit, PDF from ₹79." />
+    <!-- Structured data for search engines. Keep the prices in step with src/pricing.js. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "ResumeIQ",
+            "url": "https://www.myresumeiq.io/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Tailor your resume to any job description with edits you approve. Nothing is added that your resume does not support.",
+            "offers": [
+              { "@type": "Offer", "name": "1 PDF download", "price": "79", "priceCurrency": "INR" },
+              { "@type": "Offer", "name": "10 PDF downloads (30 days)", "price": "399", "priceCurrency": "INR" },
+              { "@type": "Offer", "name": "Unlimited PDF downloads (30 days)", "price": "799", "priceCurrency": "INR" }
+            ]
+          },
+          {
+            "@type": "Organization",
+            "name": "ResumeIQ",
+            "url": "https://www.myresumeiq.io/",
+            "logo": "https://www.myresumeiq.io/favicon.svg",
+            "email": "rahul@myresumeiq.io"
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -82,7 +110,25 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Plain HTML for search engines and slow connections. React replaces it as soon as the app
+           loads (createRoot clears #root), so keep it in step with the home page in src/ResumeLLM.jsx. -->
+      <main style="max-width:640px;margin:0 auto;padding:14vh 20px 40px;font:16px/1.6 system-ui,-apple-system,'Segoe UI',sans-serif;color:#1F2A2E">
+        <h1 style="font-size:32px;line-height:1.2;font-weight:500;margin:0 0 10px;text-align:center">Tailor your resume to any job description</h1>
+        <p style="text-align:center;color:#5F6B6E;margin:0 0 28px">Attach or paste your resume, then the job you want. ResumeIQ takes you through every change.</p>
+        <h2 style="font-size:16px;margin:0 0 8px">How it works</h2>
+        <ol style="padding-left:20px;margin:0">
+          <li><b>Add your resume</b> and paste the job description.</li>
+          <li><b>Review each suggested change</b>: accept, edit or skip. Nothing is added that your resume doesn't already support.</li>
+          <li><b>Edit anything yourself</b>, choose a template and download a PDF.</li>
+        </ol>
+        <h2 style="font-size:16px;margin:20px 0 8px">Pricing</h2>
+        <p style="margin:0">Free to edit and preview. Downloading your PDF costs ₹79 for one, ₹399 for 10 (30 days) or ₹799 unlimited (30 days). One-time payments, no subscription. <a href="/refund.html">Refund policy</a></p>
+        <h2 style="font-size:16px;margin:20px 0 8px">Guides</h2>
+        <p style="margin:0"><a href="/tailor-resume-to-job-description">Tailor your resume to a job description</a> · <a href="/product-manager-resume">Product manager resume</a> · <a href="/software-engineer-resume">Software engineer resume</a> · <a href="/ats-friendly-resume">Make your resume ATS-friendly</a></p>
+        <p style="margin:28px 0 0;font-size:13px;color:#5F6B6E">ResumeIQ is operated by Rahul Sinha, India · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/contact.html">Contact</a></p>
+      </main>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
