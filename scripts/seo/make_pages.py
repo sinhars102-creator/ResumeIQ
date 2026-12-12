@@ -188,7 +188,9 @@ PAGES = [
 
 
 from pages_more import MORE, ROLE_SLUGS
+from pages_third import THIRD
 PAGES.extend(MORE)
+PAGES.extend(THIRD)
 TODAY = "2026-12-12"
 HUB = "resume-guides"
 
@@ -289,7 +291,8 @@ def hub():
     groups = [
         ("Tailor your resume to a job", ["tailor-resume-to-job-description", "job-description-keywords", "ats-friendly-resume"]),
         ("Resumes by role", ROLE_SLUGS),
-        ("Format and writing", ["resume-format-for-experienced", "resume-summary-examples", "service-to-product-company-resume"]),
+        ("Format and writing", ["resume-format-for-experienced", "resume-summary-examples", "resume-headline-examples",
+                                "key-skills-for-resume", "career-gap-resume", "service-to-product-company-resume"]),
     ]
     by = {o["slug"]: o for o in PAGES}
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/{s}", "name": by[s]["nav"]}
