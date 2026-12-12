@@ -1423,7 +1423,7 @@ export default function ResumeLLM() {
                 <li><b>Edit anything yourself</b>, choose a template and download a PDF.</li>
               </ol>
               <p className="rl-about-price">{PRICE_LINE} <a href="/refund.html">Refund policy</a></p>
-              <p className="rl-about-guides">Guides: <a href="/tailor-resume-to-job-description">Tailor to a job description</a> · <a href="/product-manager-resume">Product manager resume</a> · <a href="/software-engineer-resume">Software engineer resume</a> · <a href="/ats-friendly-resume">ATS-friendly resume</a></p>
+              <p className="rl-about-guides">Guides: <a href="/tailor-resume-to-job-description">Tailor to a job description</a> · <a href="/product-manager-resume">Product manager resume</a> · <a href="/software-engineer-resume">Software engineer resume</a> · <a href="/ats-friendly-resume">ATS-friendly resume</a> · <a href="/resume-guides">All guides</a></p>
             </section>
             <p className="rl-legal">ResumeIQ is operated by Rahul Sinha, India · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/contact.html">Contact</a> · <button type="button" className="rl-linkbtn" onClick={reopenCookieSettings}>Cookie settings</button></p>
           </div>

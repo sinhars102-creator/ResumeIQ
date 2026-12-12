@@ -49,6 +49,34 @@
     {
       "source": "/ats-friendly-resume",
       "destination": "/ats-friendly-resume.html"
+    },
+    {
+      "source": "/resume-guides",
+      "destination": "/resume-guides.html"
+    },
+    {
+      "source": "/data-analyst-resume",
+      "destination": "/data-analyst-resume.html"
+    },
+    {
+      "source": "/business-analyst-resume",
+      "destination": "/business-analyst-resume.html"
+    },
+    {
+      "source": "/resume-format-for-experienced",
+      "destination": "/resume-format-for-experienced.html"
+    },
+    {
+      "source": "/job-description-keywords",
+      "destination": "/job-description-keywords.html"
+    },
+    {
+      "source": "/service-to-product-company-resume",
+      "destination": "/service-to-product-company-resume.html"
+    },
+    {
+      "source": "/resume-summary-examples",
+      "destination": "/resume-summary-examples.html"
     }
   ],
   "headers": [
