@@ -77,6 +77,18 @@
     {
       "source": "/resume-summary-examples",
       "destination": "/resume-summary-examples.html"
+    },
+    {
+      "source": "/resume-headline-examples",
+      "destination": "/resume-headline-examples.html"
+    },
+    {
+      "source": "/key-skills-for-resume",
+      "destination": "/key-skills-for-resume.html"
+    },
+    {
+      "source": "/career-gap-resume",
+      "destination": "/career-gap-resume.html"
     }
   ],
   "headers": [
