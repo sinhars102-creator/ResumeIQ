@@ -33,6 +33,22 @@
     {
       "source": "/contact",
       "destination": "/contact.html"
+    },
+    {
+      "source": "/tailor-resume-to-job-description",
+      "destination": "/tailor-resume-to-job-description.html"
+    },
+    {
+      "source": "/product-manager-resume",
+      "destination": "/product-manager-resume.html"
+    },
+    {
+      "source": "/software-engineer-resume",
+      "destination": "/software-engineer-resume.html"
+    },
+    {
+      "source": "/ats-friendly-resume",
+      "destination": "/ats-friendly-resume.html"
     }
   ],
   "headers": [

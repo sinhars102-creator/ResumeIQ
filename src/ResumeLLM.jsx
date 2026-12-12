@@ -1407,7 +1407,7 @@ export default function ResumeLLM() {
           />
         ) : empty ? (
           <div className="rl-hero">
-            <h1>{name ? `Hi ${name}, where should we start?` : "Where should we start?"}</h1>
+            <p className="rl-hero-title">{name ? `Hi ${name}, where should we start?` : "Where should we start?"}</p>
             <p className="rl-hero-sub">{resume ? "Your resume is ready. Paste a job description and I'll tailor it, one change at a time." : "Attach or paste your resume, then the job you want. I'll take you through every change."}</p>
             {composer}
             <div className="rl-starters">
@@ -1416,13 +1416,14 @@ export default function ResumeLLM() {
               ))}
             </div>
             <section className="rl-about" aria-label="About ResumeIQ">
-              <h2>Tailor your resume to any job, with edits you approve</h2>
+              <h1>Tailor your resume to any job description, with edits you approve</h1>
               <ol>
                 <li><b>Add your resume</b> and paste the job description.</li>
                 <li><b>Review each suggested change</b>: accept, edit or skip. Nothing is added that your resume doesn't already support.</li>
                 <li><b>Edit anything yourself</b>, choose a template and download a PDF.</li>
               </ol>
               <p className="rl-about-price">{PRICE_LINE} <a href="/refund.html">Refund policy</a></p>
+              <p className="rl-about-guides">Guides: <a href="/tailor-resume-to-job-description">Tailor to a job description</a> · <a href="/product-manager-resume">Product manager resume</a> · <a href="/software-engineer-resume">Software engineer resume</a> · <a href="/ats-friendly-resume">ATS-friendly resume</a></p>
             </section>
             <p className="rl-legal">ResumeIQ is operated by Rahul Sinha, India · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/refund.html">Refunds</a> · <a href="/contact.html">Contact</a> · <button type="button" className="rl-linkbtn" onClick={reopenCookieSettings}>Cookie settings</button></p>
           </div>
